@@ -1,0 +1,53 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* d1_mail_failure_activity
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 18.0\n"
+"Report-Msgid-Bugs-To: \n"
+"Last-Translator: dooIT B.V.\n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: \n"
+
+#. module: d1_mail_failure_activity
+#: model:mail.activity.type,name:d1_mail_failure_activity.d1_mail_activity_type_mail_failure
+msgid "Email not sent"
+msgstr "E-mail niet verzonden"
+
+#. module: d1_mail_failure_activity
+#. odoo-python
+#: code:addons/d1_mail_failure_activity/models/mail_mail.py:0
+msgid "The e-mail \"%(subject)s\" was not sent."
+msgstr "De e-mail \"%(subject)s\" is niet verzonden."
+
+#. module: d1_mail_failure_activity
+#. odoo-python
+#: code:addons/d1_mail_failure_activity/models/mail_mail.py:0
+msgid "Sender: %(sender)s"
+msgstr "Afzender: %(sender)s"
+
+#. module: d1_mail_failure_activity
+#. odoo-python
+#: code:addons/d1_mail_failure_activity/models/mail_mail.py:0
+msgid "Recipient(s): %(recipients)s"
+msgstr "Ontvanger(s): %(recipients)s"
+
+#. module: d1_mail_failure_activity
+#. odoo-python
+#: code:addons/d1_mail_failure_activity/models/mail_mail.py:0
+msgid "Reason: %(reason)s"
+msgstr "Reden: %(reason)s"
+
+#. module: d1_mail_failure_activity
+#. odoo-python
+#: code:addons/d1_mail_failure_activity/models/mail_mail.py:0
+msgid ""
+"Check the mailbox connection or the e-mail address and resend the e-mail via"
+" the red envelope in the chatter."
+msgstr ""
+"Controleer de mailkoppeling of het e-mailadres en verstuur de e-mail opnieuw"
+" via het rode envelopje in de chatter."

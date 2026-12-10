@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <!-- noupdate: de klant mag naam/pictogram/kleur zelf aanpassen -->
+    <data noupdate="1">
+        <record id="d1_mail_activity_type_mail_failure" model="mail.activity.type">
+            <field name="name">Email not sent</field>
+            <field name="icon">fa-envelope</field>
+            <field name="decoration_type">danger</field>
+            <field name="category">default</field>
+            <field name="delay_count">0</field>
+            <field name="sequence">99</field>
+        </record>
+    </data>
+</odoo>
